@@ -1,0 +1,9 @@
+Welcome to the algorithm wiki!
+
+```sequence
+A->>B:a2b
+B->>C:b2c
+C->>B:c2b
+B->>A:b2a
+
+```
